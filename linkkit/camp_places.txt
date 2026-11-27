@@ -1,0 +1,87 @@
+# The outlying Jasenovac sites.
+#
+# A death recorded at any place listed here is counted as a death at the Jasenovac
+# sites, alongside Jasenovac and Stara Gradiska themselves.  Those two -- and
+# "Gradina kod Jasenovca" -- are NOT listed: they are recognized by the rules
+# in campplace.py (the Jasenovac and Gradiska families, with their guards
+# against Nova Gradiska and Bosanska Gradiska).
+#
+# WHAT THIS LIST IS, AND IS NOT
+# -----------------------------
+# Which sites count among the Jasenovac sites is an open question.  Compilers and
+# historians draw its boundary differently -- whether a given estate, brickworks
+# or execution ground across the Sava counts as part of "Jasenovac" -- and a
+# study whose subject is how often two sources DISAGREE about where someone
+# died cannot avoid drawing that boundary somewhere, because it decides what a
+# "different place" is.  This study does not adjudicate the question.  It adopts
+# one fixed, fairly broad list, as a free choice, and states it here in full.
+#
+# The default is L64's table of the Jasenovac sites.  L64 is an early
+# version of the 1964 register, held as the Access database ZrtveRata.mdb and
+# not yet publicly available; the table is StratisteJasenovac (place of death,
+# victim count), 18 rows, headed by Jasenovac 67,854 and Stara Gradiska 15,590.
+# Its 15 outlying sites are section (a) below; the other three -- Jasenovac,
+# Stara Gradiska, Gradina kod Jasenovca -- are recognized by rules instead.
+# That list of place NAMES is the ONLY thing this study takes from L64: no
+# record, and none of the table's counts, enters any result.  Whether the table
+# was compiled with the 1964 census or added by whoever built the database is
+# not known.  It is NOT in the Museum of Genocide Victims edition this pipeline
+# reads.
+#
+# Any other list can be substituted.  Edit this file: add a line to count a
+# place as one of the Jasenovac sites, delete or comment one out to stop counting it.
+# Emptying it entirely gives the "two camps only" reading.  Entries are matched
+# as WHOLE place strings, never by prefix, because most of these names are
+# shared with unrelated settlements (see campplace.py); they are folded before
+# matching, so "Dubičke krečane" and "dubicke krecane" are the same entry.
+#
+# ⚠ This file is inside a hashed package.  Any edit changes the code digest,
+# and every report records the digest it was produced under -- so a run under a
+# different boundary can never be mistaken for the published one.  That is
+# deliberate: the boundary moves the published figures.
+#
+# ---------------------------------------------------------------------------
+# (a) The 15 outlying sites of L64's StratisteJasenovac table.
+mlaka
+dubica
+jablanac
+draksenic
+uskoci
+crkveni bok
+strug
+dubicke krecane
+prosara
+kosutarica
+bacinske krecane
+krapje
+ustica
+brocice
+novska,brocice
+#
+# (b) Spellings of the sites above as the 1964 register actually prints them:
+#     mis-settings, inflections and OCR slips.  Not additional places -- the
+#     same places, so they belong with the list, whatever list is chosen.
+mlaki              # Mlaka
+jablenac           # Jablanac
+crveni bok         # Crkveni Bok
+crkveni bak        # Crkveni Bok
+struge             # Strug
+strugah            # Strug
+veliki strug       # Strug
+strug-slavonija    # Strug
+krecane h dubic    # Dubicke krecane (Hrvatska Dubica)
+krec.dubica hr     # Dubicke krecane; printed "Kreč.dubica hr." -- the trailing stop is stripped on lookup
+prosar             # Prosara
+kosdarica          # Kosutarica
+kraplje            # Krapje
+kostarica          # Kosutarica; Lukic, Rat i djeca Kozare (added 2026-09-28)
+krecane            # Dubicke or Bacinske krecane, both in (a); bare in Lukic
+dubicka krecana    # Dubicke krecane; Lukic
+#
+# (c) NOT in the default.  Bare "Gradina" is one of the Jasenovac sites in much of the
+#     historiography but the L64 table lists only the qualified form "Gradina kod
+#     Jasenovca", which the Jasenovac rule already accepts.  Uncomment to include:
+#     on the 2026-09-23 build this moves 1 pair of the principal linkage and 49
+#     register records.
+# gradina
+# gornja gradina

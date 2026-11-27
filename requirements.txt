@@ -1,0 +1,75 @@
+# Third-party packages this pipeline imports.  Everything else it uses is in
+# the Python standard library.
+#
+# Two versions are pinned, and only because each was measured to matter.
+#
+# PyMuPDF.
+# A purge-and-rebuild in a fresh environment installed 1.28.2,
+# whose text extraction of Romano's register (acquire/crossref/romano/extract.py)
+# drops and merges passages -- 2,394 lines of jr_persons.txt differ -- and the
+# Romano parse refuses the result ("not the file this was written against").
+# Under 1.27.2.3 the extraction is byte-identical to the build the paper
+# reports.  The register's and CENDO's extractions, which also use PyMuPDF,
+# came out identical under both versions.
+#
+# matplotlib.  A fresh environment installed 3.11.2, under which
+# the pipeline figure fails its own label-overflow check (figures/pipeline.py)
+# and make_all exits 1.  Under 3.10.8 all fifteen figures redraw byte-identical
+# to the ones the paper prints.
+#
+# Otherwise no version is pinned, deliberately.  The reproducibility guarantee of this
+# package is over the *build*: the same build directory plus the same code
+# produces byte-identical reports, and that is checked directly by
+#
+#     python3 -m analysis.run_all --digest-check
+#
+# The acquisition stages, which are the ones that could silently change what
+# they fetch, pin the SHA-256 of every downloaded file instead (see
+# acquire/books.py).  Pinning library versions on top of that would add
+# brittleness without adding a guarantee.
+#
+# Every importer of each one is named, not just the first.  Two of these are
+# imported by the analysis half as well as the acquisition half, and an
+# incomplete list here is read as "the analyses need nothing" -- which is
+# nearly, but not quite, true.
+#
+#   requests     acquire/*                fetching pages, PDFs and spreadsheets
+#                linkkit/fetch.py         the shared cache behind them
+#   pymupdf      acquire/mg64.py          PDF text extraction (imported as `fitz`)
+#                acquire/crossref/*       Romano and CENDO extraction
+#                analysis/spot_audit.py   rendering the page images for the audit
+#   openpyxl     sources/crossref.py      reading the Auschwitz workbook
+#                analysis/validate_parse.py   re-reading it to check the parse
+#                acquire/crossref/*       writing the CENDO and Auschwitz sheets
+#   xlsxwriter   export/workbook.py       writing the case workbook
+#   matplotlib   figures/*                the thirteen figures the paper prints from figures/
+#
+# The two analysis importers above are both function-local, on purpose: the
+# modules import, and `analysis.run_all` completes, on a machine with neither
+# package.  What is lost is the page images in the spot audit and the Auschwitz
+# half of the parse validation, and each says so in its own report.
+#
+# Also required, but not a Python package:
+#   pdftotext    linkkit/pdftext.py       from poppler-utils; the Miletić and
+#                                         Romano parses read `pdftotext -layout`
+
+requests
+pymupdf==1.27.2.3
+openpyxl
+xlsxwriter
+matplotlib==3.10.8
+
+# --- optional -------------------------------------------------------------
+# Neither of these is needed to reproduce anything in the paper, and both are
+# commented out rather than listed, because a line in a requirements file is an
+# instruction to install and a comment two lines above it saying "not needed"
+# does not undo that.  Uncomment either if you want it.
+#
+#   tqdm     progress bars on the long linkages; linkkit/linkage.py and
+#            acquire/mg64.py both define a no-op fallback when it is missing
+#   abydos   the Beider-Morse phonetic comparison, which is one of five methods
+#            in linkkit/compare.py and is not the one the study uses -- no
+#            published configuration sets `fuzzy_method` at all
+#
+# tqdm
+# abydos

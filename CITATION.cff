@@ -1,0 +1,79 @@
+# Citation File Format 1.2.0 -- https://citation-file-format.github.io/
+#
+# GitHub reads this file and offers a "Cite this repository" button on the
+# repository page, which is why it exists. Two things about it are deliberate:
+#
+#   * `preferred-citation` has `type: unpublished`. The paper is not published
+#     yet. It would be trivial to write `type: article` with the journal name
+#     already filled in, and it would be a claim about the world that is not
+#     true today. WHEN THE PAPER IS ACCEPTED, change the type to `article` and
+#     add `journal`, `year`, `volume`, `issue`, `start`, `end` and `doi`. Until
+#     then a reader citing this gets an honest "unpublished manuscript".
+#
+#   * There is no `version:` field and no code digest here. The code carries a
+#     SHA-256 digest (`python3 -m analysis.run_all --digest-check`) which is the
+#     real identifier of a published build, and it is already written in four
+#     places that have to be kept in step. Copying it into a fifth would add a
+#     maintenance trap without adding a guarantee: nothing validates this file
+#     against the code, so a stale digest here would be worse than none. Cite
+#     the repository by commit; the digest is printed by the code and by every
+#     report the code writes.
+
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite both the software itself and the paper
+  it was written for, using the metadata below.
+title: >-
+  mg64: a reproducible pipeline for linking the Jasenovac Memorial Site list,
+  the 1964 Yugoslav register, and further sources
+abstract: >-
+  Acquires fifteen public sources on the victims of the Jasenovac sites,
+  loads them into a single record schema, links any configured pair of them by a
+  deterministic rule, and reports where two records about one person disagree --
+  without ever recording that either source is mistaken. Releases the pipeline
+  and not its output: no compiled register of named dead people is hosted here.
+type: software
+license: MIT
+repository-code: 'https://github.com/szsj64/mg64'
+keywords:
+  - record linkage
+  - historical victim lists
+  - Jasenovac
+  - reproducibility
+  - data quality
+authors:
+  - family-names: "Banić"
+    given-names: "Nikola"
+    affiliation: "Independent researcher, Zagreb, Croatia"
+    email: nbanic@gmail.com
+  - family-names: "Koić"
+    given-names: "Mladen"
+    affiliation: "Independent researcher, Zagreb, Croatia"
+  - family-names: "Rotim"
+    given-names: "Krešimir"
+    affiliation: "Independent researcher, Zagreb, Croatia"
+  - family-names: "Leljak"
+    given-names: "Roman"
+    affiliation: "Municipality of Radenci, Radenci, Slovenia"
+
+preferred-citation:
+  type: unpublished
+  title: >-
+    Linking the Jasenovac list, the 1964 Yugoslav register, and some further
+    data sources
+  authors:
+    - family-names: "Banić"
+      given-names: "Nikola"
+      affiliation: "Independent researcher, Zagreb, Croatia"
+      email: nbanic@gmail.com
+    - family-names: "Koić"
+      given-names: "Mladen"
+      affiliation: "Independent researcher, Zagreb, Croatia"
+    - family-names: "Rotim"
+      given-names: "Krešimir"
+      affiliation: "Independent researcher, Zagreb, Croatia"
+    - family-names: "Leljak"
+      given-names: "Roman"
+      affiliation: "Municipality of Radenci, Radenci, Slovenia"
+  year: 2026
+  notes: "Manuscript."

@@ -1,0 +1,73 @@
+# A reviewed gazetteer for the comparison of two death places OUTSIDE the
+# Jasenovac sites (linkkit.campplace.places_compatible).  Built 2026-10-04 at
+# the author's decision, by hand, from every disputed pair of place names in
+# the build (1,176 distinct pairs over the 105 pairs of sources): a candidate
+# was screened by rule (near-identical spelling, an abbreviation, a "kod X" /
+# "okolica X" form) or seen among the most frequent pairs, and kept ONLY when
+# the two names are plainly one place, or one plainly inside the other.
+#
+# Never merged: villages against a mountain or region (Kozara, Petrova gora),
+# neighboring towns, and any pair that may be two real places.  The headline
+# cannot move: it asks only whether a place is one of the Jasenovac sites.
+#
+# same<TAB>A<TAB>B         A and B name one place (spelling, case, abbreviation)
+# inside<TAB>A<TAB>B       A lies inside B (so the two do not disagree)
+# Names are compared case- and diacritic-folded, whole string.
+same	Njemačka	Nemačka
+same	Donji Sjeničak	D.sjeničak
+same	Mala Vranovina	M.vranovina
+same	Tenja	Tenje
+same	Podprisoje	Potprisoje
+same	Pljevlja	Plevlja
+same	Pljevlja	Plevlje
+same	Pljevlja	Plejvlja
+same	Dobrljin	Dobljin
+same	Loborgrad	Laborgrad
+same	Loborgrad	Lobnorgrad
+same	Vojinovići	Voinovići
+same	Rijeka Crnojevića	Rij.crnojevića
+same	Bosanski Petrovac	Bos.petrovac
+same	Bosansko Grahovo	Bos.grahovo
+same	Gornji Milanovac	G.milanovac
+same	Slavonska Požega	Sl.požega
+same	Slavonska Požega	Sl. Požega
+same	Slavonska Požega	Slav. Požega
+same	Jajce	Okolina jajca
+same	Sisak	okolica Siska
+same	Foča	Kod foče
+same	Dachau	Dahau
+same	Đakovo	Dajkovo
+same	Sutjeska	Sutijeska
+same	Crikvenica	Crikvenice
+same	Krivošije	Krivašije
+same	Mateševo	Mataševo
+same	Virpazar	Vir Pazar
+same	Žužemberk	Žuženberk
+same	Šiprage	Šiptage
+same	Motajica	Motaica
+same	Karlovac	Kaveovac
+same	Osijek	Osjek
+same	Lopud	Lapud
+same	Mratinje	Mrtinje
+same	Lebršnik	Lebrinik
+same	Farkašić	Frkošić
+same	Dolža	Dolže
+same	Auschwitz	Aušvic
+same	Auschwitz	Oświęcim
+same	Auschwitz	Oswiecin
+same	Auschwitz	Auscwitz
+inside	Dotrščina	Zagreb
+inside	Maksimir	Zagreb
+inside	Rakov Potok	Zagreb
+inside	Dotrščina	Maksimir
+inside	Topovske šupe	Beograd
+inside	Banjica	Beograd
+inside	logor Rižarna	Trst
+inside	Glinska crkva	Glina
+inside	Danica	Koprivnica
+inside	logor Slana	Pag
+inside	Beisfjord	Norveška
+inside	Mehino Stanje	Kladuša
+inside	Mehino Stanje	Velika Kladuša
+inside	Auschwitz	Poljska
+inside	Slavonija	Hrvatska

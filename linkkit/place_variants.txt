@@ -1,0 +1,32 @@
+# Spellings of one named country or camp, merged ONLY where the study tallies
+# which places are named in a disagreement (analysis.triangulate,
+# places_named_where_linked_records_disagree). Never used to compare two
+# records: the comparison of places is linkkit.campplace's and is unchanged.
+#
+# Reviewed by hand against every disputed place string in the build of
+# 2026-10-04, at the author's decision ("merge a short reviewed list"). Only
+# spellings of the SAME named country or camp. NOT merged: "Nemački logor"
+# (a German camp, unnamed), "Zemun" against "Zemun Sajmište" (the town and
+# the camp in it), ordinary town spellings.
+#
+# Format: the name shown<TAB>a variant as printed (compared case- and
+# diacritic-folded, whole string).
+Auschwitz	Auschwitz
+Auschwitz	Aušvic
+Auschwitz	Oświęcim
+Auschwitz	Oswiecin
+Auschwitz	Auscwitz
+Auschwitz	Oświęcim Brzezinka
+Germany	Njemačka
+Germany	Nemačka
+Mauthausen	Mathausen
+Mauthausen	Mathauzen
+Mauthausen	Mauthausen nemačka
+Dachau	Dachau
+Dachau	Dahau-Njemačka
+Dachau	Dahau nemačka
+Buchenwald	Buchenwald
+Buchenwald	Buhenvald
+Auschwitz	Birkenau
+Treblinka	Treblinka
+Treblinka	Treblinjka Poljska

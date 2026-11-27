@@ -1,0 +1,31 @@
+# Death-place entries that name no place: circumstances, units, and a truncated
+# "unknown".  Read by linkkit.campplace.states_a_place; a value listed here is
+# "no place", neither agreement nor disagreement.  Reviewed by hand against all
+# 623 strings the 1964 register gives as "another place" in the principal
+# linkage (2026-10-03, after a referee's reading); a vague place ("Bosna",
+# "Slavonija", "Nemacki logor", "Pravac Petrinja") is a place and is NOT here.
+# One per line, as printed; compared after the module's own folding.
+Ubijen od ustaša
+Ubijen od strane ust
+Od ustaša
+Ubile ustaše
+Streljale ga ustaše
+Kod kuće
+Otjeran od kuće
+Oteran od kuće
+Pravcu
+Posledice iz logora
+Posledice logora
+Nep
+Iz zatvora
+Odve.iz bolnice
+U internac.na Putu
+1.krajiška brigada
+2.krajiška brigada
+2 sremski Part. odre
+Kordunaš.odred
+Bilogorski odred
+Od vr. divizije
+Vražja divizija
+Na gaju u akcij
+Kod crkve

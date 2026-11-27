@@ -1,0 +1,18 @@
+# Python and test-tool caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Backups written during editing
+*.bak*
+
+# Never released (the paper's Responsible use section: no file of named dead is
+# distributed): the map's table of differing pairs and the GeoNames dumps, if
+# anyone keeps them beside the map scripts
+paper/figsrc/cases.tsv
+paper/figsrc/geonames/
+
+# Build outputs belong under the build root, never in the code tree
+build/
